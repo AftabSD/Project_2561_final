@@ -1,0 +1,20 @@
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.*;
+import java.awt.geom.*;
+import java.util.*;
+import java.util.Calendar;
+import java.util.Date;
+import java.util.List;
+import java.util.ArrayList;
+import javax.swing.Timer;
+
+/**
+ * Custom JPanel that renders a simple aircraft visualization
+ * that rotates based on roll, pitch, and yaw values
+ */
+public class AircraftPanel extends JPanel {
+    // Flight parameters
+    private double roll = 0.0;  // -180 to +180 degrees
+    private double pitch = 0.0; // -90 to +90 degrees
+    private double yaw = 0.0;   // -180 to +180 degrees
